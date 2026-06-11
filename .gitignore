@@ -1,0 +1,15 @@
+# Dataset
+data/
+
+# Model & Outputs
+saved_model/
+outputs/
+
+# Python Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
